@@ -5,7 +5,6 @@ Description:
 * It has been observed that segmentation aids the match.
 * For vertex storage, I'm using KDTrees.
 * Texture loading and adaptive stiffness were not yet added in this version of the algorithm.
-
 * It was written in QtCreator, C++ (Libraries: OpenGL, GLEW, GLFW3, Boost, Eigen) under Ubuntu 14.04.
 * I had to move to Windows 10, VS2015 and my development will be continued here.
 * Segmentation.h and Segmentation.cpp are not needed for the program to work. They are old versions of the segmentation by curvature
